@@ -11,7 +11,7 @@ function ClickablePicture() {
     }
 
     return (
-        <img src={image} alt="image" onClick={()=> changeImage()}></img>
+        <img src={image} alt="image" onClick={changeImage}></img>
     );
 }
 export default ClickablePicture

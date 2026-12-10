@@ -10,12 +10,13 @@ import dice6 from "../assets/images/dice6.png"
 
 function Dice() {
     const sidesOfDice = [diceEmpty,dice1, dice2, dice3, dice4, dice5, dice6];
-    const [side, setSide] = useState(dice2);
+    const randomIndex = () => Math.floor(Math.random() * 6) + 1 ;
+
+    const [side, setSide] = useState(sidesOfDice[randomIndex()]);
 
     const getRandomSide = () => {
-        const randomIndex = Math.floor(Math.random() * 6) + 1 ;
         setTimeout(()=>{
-            setSide(sidesOfDice[randomIndex]);
+            setSide(sidesOfDice[randomIndex()]);
         }, 1000);
         setSide(sidesOfDice[0]);
     }
