@@ -1,0 +1,43 @@
+.App button {
+  margin-right: 5px;
+}
+
+.counter-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+  padding: 20px 36px;
+  margin-top: 20px;
+  border: 1px solid #0d6efd;
+  background-color: #ffffff;
+}
+
+.counter-btn {
+  width: 44px;
+  height: 44px;
+  background-color: #0d6efd;
+  color: #ffffff;
+  border: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.counter-btn:hover {
+  background-color: #0b5ed7;
+}
+
+.counter-value {
+  font-size: 2rem;
+  color: #000000;
+  min-width: 24px;
+  text-align: center;
+}
+
+.dice-img {
+  width: 150px;
+  cursor: pointer;
+}
