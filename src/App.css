@@ -1,0 +1,19 @@
+.likes {
+  margin: 1rem;
+}
+.one {
+  margin: 0.5rem;
+}
+
+.counter-wrapper {
+  margin: 1rem;
+  border: solid blue 1px;
+  display: inline-flex;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.minus,
+.plus {
+  background-color: blue;
+}
