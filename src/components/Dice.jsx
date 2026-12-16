@@ -9,11 +9,13 @@ import dice6 from "../assets/images/dice6.png";
 
 export default function Dice() {
   const dices = [dice1, dice2, dice3, dice4, dice5, dice6];
-  let randomDice = dices[Math.floor(Math.random() * 6)];
-  const [photo, setPhoto] = useState(randomDice);
-  return photo !== dice0 ? (
-    <img src={photo} onClick={() => setPhoto(dice0)} />
-  ) : (
-    <img src={photo} onClick={() => setPhoto(randomDice)} />
-  );
+  const [photo, setPhoto] = useState(dices[Math.floor(Math.random() * 6)]);
+
+  function clicker() {
+    if (photo === dice0) return;
+    setPhoto(dice0);
+    setTimeout(() => setPhoto(dices[Math.floor(Math.random() * 6)]), 1000);
+  }
+
+  return <img src={photo} onClick={() => clicker()} />;
 }
