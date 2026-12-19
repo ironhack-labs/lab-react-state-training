@@ -3,6 +3,7 @@ import LikeButton from "./components/likebutton";
 import Counter from "./components/counter";
 import ClickablePicture from "./components/ClickablePicture"; 
 import Dice from "./components/dice";
+import Discobutton from "./components/discobutton";
 function App() {
   return (
     <div className="App">
@@ -11,6 +12,7 @@ function App() {
       <Counter/>
       <ClickablePicture/>
       <Dice/>
+      <Discobutton/>
     </div>
   );
 }
